@@ -34,7 +34,6 @@ public class Application {
             System.out.println(ex.getMessage());
         }
 
-        System.out.println("Qui il record con id 1: " + eventoDAO.getById(1));
         System.out.println("Qui il record con id 10: " + fromDb);
 
         try {
